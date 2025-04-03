@@ -4,6 +4,6 @@ RSDL is a Rust wrapper for the SDL3 & SDL3_ttf library, designed to facilitate 2
 
 # RSDL Modules
 * [Artist](https://github.com/IsuiGit/RSDL/wiki/Artist)
-* Collider
-* Observer
-* Screenwriter
+* [Collider](https://github.com/IsuiGit/RSDL/wiki/Collider)
+* [Observer](https://github.com/IsuiGit/RSDL/wiki/Observer)
+* [Screenwriter](https://github.com/IsuiGit/RSDL/wiki/Screenwriter)
