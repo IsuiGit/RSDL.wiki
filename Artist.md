@@ -6,7 +6,9 @@ This function initializes a new `Artist` object by opening a font file using the
 
 ###### Parameters
 
-- `sdl3`: A mutable reference to the SDL3 object that manages the graphical context and rendering.
+- ```rust 
+sdl3
+```: A mutable reference to the SDL3 object that manages the graphical context and rendering.
 - `file`: A string slice representing the path to the font file to be loaded.
 - `ptsize`: A `f32` value representing the size of the font to be loaded.
 
